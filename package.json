@@ -1,0 +1,33 @@
+{
+  "name": "paginated-data-table",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kersy-merissa/paginated-data-table.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kersy-merissa/paginated-data-table/issues"
+  },
+  "homepage": "https://github.com/kersy-merissa/paginated-data-table#readme",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1"
+  }
+}
